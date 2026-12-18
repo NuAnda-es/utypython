@@ -1,58 +1,106 @@
-# UtyPython
+# NuAnda UtyPython
 
-**Sviluppo Python.** Hai realizzato uno strumento in Python e vuoi darlo a qualcuno che non ha Python installato. Per convertire Python in exe con UtyPython scegli il file .py, aggiungi un'icona .ico se vuoi e crei l'eseguibile con un clic. Il programma installa le dipendenze necessarie, salva il file requirements.txt e ti lascia un'applicazione .exe che funziona su Windows senza installare Python. In più, tiene aggiornati Python e i suoi pacchetti.
+**Sviluppo Python.** Hai scritto uno strumento in Python e vuoi darlo a chi non ha Python installato. Con NuAnda UtyPython trascini il file .py, scegli un'icona .ico o .png e crei il programma: su Windows, una cartella con l'exe, i suoi dati e, se vuoi, il suo installer; su un Mac con chip Apple, l'applicazione .app e il suo .dmg. Prima ti dice quali librerie mancano, le installa e, se una non si installa, ti spiega il perché con parole semplici.
 
 [Pagina del programma e prova gratuita di 3 giorni](https://nuanda2.com/it/software/utypython) · In spagnolo: [README.md](README.md) · In catalano: [README.ca.md](README.ca.md)
 
-> In questo repository c'è la documentazione di UtyPython: cosa fa, domande frequenti e segnalazioni di errori. Qui non si scarica il programma.
+> In questo repository c'è la documentazione di NuAnda UtyPython: cosa fa, domande frequenti e segnalazioni di errori. Qui non si scarica il programma.
 
-![UtyPython](https://nuanda2.com/img/utypython.webp)
+![NuAnda UtyPython](https://nuanda2.com/img/nuanda-utypython-it.webp)
 
-## Come convertire Python in exe passo dopo passo
+## Come convertire Python in exe passo per passo
 
-1. **Scegli il file .py**: selezionalo o trascinalo nella finestra.
-2. **Aggiungi l'icona** se vuoi, un file .ico per l'applicazione.
-3. **Installa le dipendenze.** UtyPython installa ciò che serve al programma.
-4. **Salva i requirements**, l'elenco dei pacchetti per reinstallarli quando serve.
-5. **Crea l'EXE** e avrai l'applicazione pronta da usare su Windows.
+1. **Trascina il file .py** nella finestra o sceglilo. NuAnda UtyPython ti mostra le librerie installate e quelle mancanti.
+2. **Scegli l'icona**, un file .ico o .png.
+3. **Scrivi i dati del programma**: nome, versione, autore e copyright, che compaiono nelle proprietà dell'exe.
+4. **Crea il programma**, in una cartella o in un file unico, con o senza console.
+5. **Provalo e crea l'installer.** NuAnda UtyPython apre il programma appena creato, ti dice se si avvia o si chiude con un errore e ne prepara l'installer.
 
-Tutto si fa da una finestra. Trascini il file .py o l'icona, oppure ne incolli il percorso, e non serve scrivere alcun comando.
+![NuAnda UtyPython con un file .py appena trascinato: librerie installate, mancanti e da aggiornare, icona, dati del programma e la cartella di dati trovata da sola](https://nuanda2.com/img/nuanda-utypython-programa-it.webp)
+
+Tutto si fa da una finestra, senza scrivere comandi. Il file .py viene spostato nella cartella del programma, accanto all'exe, all'icona, ai dati e al file BUILD_INFO.txt. In modalità cartella, le librerie stanno accanto all'exe, come in qualsiasi programma Windows, e il programma si apre subito.
+
+## Tutto quello che fa NuAnda UtyPython, in una sola finestra
+
+Di solito, per convertire Python in exe, si scrivono comandi nel terminale, si indovina quale libreria manca, si riprova e alla fine si scopre che il programma non parte su un altro computer. NuAnda UtyPython fa tutto questo lavoro al posto tuo e ti avvisa di ogni problema prima che lo trovi chi riceve il programma:
+
+- **Apre il .py in uno o due decimi di secondo** e trova da solo i file di dati che usa il programma.
+- **Ti dice quali librerie mancano** e le installa una alla volta.
+- **Se una libreria non si installa, ti spiega perché** con parole normali e cosa devi fare.
+- **Mette la tua icona** sull'exe, sulla cartella e nella finestra del programma, anche con tkinter e CustomTkinter.
+- **Scrive nome, versione, autore e copyright** nelle proprietà dell'exe.
+- **Crea il programma e lo prova**: ti dice se si avvia o se si chiude con un errore.
+- **Crea l'installer**, con benvenuto, collegamenti e disinstallazione, come quello di un programma commerciale.
+- **Tiene Python aggiornato** con l'installer ufficiale di python.org.
+
+Tutto con il mouse: trascini il file, scegli l'icona e premi un pulsante.
 
 ## Creare un eseguibile Python su Windows per chi non ha Python
 
-In linea di principio, un programma scritto in Python funziona solo se il computer su cui gira ha Python e i pacchetti che usa. È un problema quando vuoi passare uno strumento a un collega o a un cliente che non programma.
+Di norma un programma scritto in Python funziona solo se il computer su cui gira ha Python e i pacchetti che usa. È un problema quando vuoi passare uno strumento a un collega o a un cliente che non programma.
 
-Convertendo Python in exe, chi riceve il programma deve solo aprire l'applicazione. Il file .exe funziona su Windows senza installare Python.
+Convertendo Python in exe, chi riceve il programma deve solo aprirlo. Il file .exe funziona su Windows senza installare Python.
 
-## Un eseguibile con la sua icona
+## Un eseguibile con la sua icona e i suoi dati
 
-Uno strumento da consegnare si riconosce prima se ha la sua icona. In UtyPython scegli o trascini un file .ico e l'applicazione .exe compare con quell'icona.
+Uno strumento da consegnare si riconosce prima se ha la sua icona. Scegli un file .ico o un .png, e il PNG diventa .ico con tutte le misure. L'icona compare sull'exe, sulla cartella e nella finestra del programma, anche nelle applicazioni fatte con tkinter o CustomTkinter.
 
-## Dipendenze e file requirements.txt
+Nelle proprietà dell'exe compaiono il nome, la versione, l'autore e il copyright che scrivi.
 
-Il requirements.txt è l'elenco dei pacchetti da cui dipende un programma Python. Con questo file chiunque può reinstallare esattamente ciò che serve al programma.
+## Un installer per il tuo programma
 
-UtyPython installa i pacchetti che usa il programma e salva il requirements.txt, così puoi reinstallarli quando serve, su un altro computer o dopo un aggiornamento.
+Su Windows, oltre all'exe, NuAnda UtyPython crea l'installer del tuo programma: pagina di benvenuto con la tua icona, immagini nitide a ogni scala di Windows, colori presi dall'icona, collegamenti nel menu Start e sul desktop, e disinstallazione. L'installer contiene anche i file di dati del programma. I testi dell'installer possono essere in italiano, spagnolo, catalano o inglese, e la cartella dell'installer prende il nome dalla lingua: Installatore, Instalador, Instal·lador o Installer.
 
-## Python e i suoi pacchetti sempre aggiornati
+![NuAnda UtyPython dopo aver creato il programma: l'exe creato in 6 secondi, 25,7 MB, e il suo installer con collegamenti e disinstallazione](https://nuanda2.com/img/nuanda-utypython-creado.webp)
 
-Oltre a creare eseguibili, UtyPython aggiorna Python e i pacchetti installati. Non devi cercare ogni aggiornamento separatamente.
+Su Mac prepara il file .dmg, il formato abituale per distribuire un'applicazione .app.
 
-## A chi serve UtyPython
+## Convertire Python in un'app per Mac
 
-Lo usano sviluppatori e tecnici che scrivono piccoli strumenti in Python e hanno bisogno che li aprano persone senza Python sul computer.
+Su un Mac con chip Apple (M1 o successivo) e macOS 13 o successivo, NuAnda UtyPython trasforma il tuo file .py in un'applicazione .app con la sua icona e crea il .dmg per consegnarla. Controlla le librerie come su Windows e ti dice se il programma appena creato si avvia.
 
-Se ciò che ti serve è un programma completo per la tua azienda, lo possiamo sviluppare con il nostro servizio di software su misura.
+Per usare NuAnda UtyPython sul Mac serve Python installato.
+
+## Librerie: cosa manca e perché non si installa
+
+Quando apri il .py vedi le librerie installate e quelle mancanti. Le versioni nuove si cercano dopo, in secondo piano, così non devi aspettare.
+
+Puoi cercare librerie, aggiornarle tutte o solo quelle che scegli, disinstallarle e salvarne l'elenco per installarlo su un altro computer. Si installano una alla volta e, se una non si installa, NuAnda UtyPython spiega il motivo con parole semplici e ti dice cosa fare:
+
+- una versione di Python troppo nuova per quella libreria
+- serve il compilatore Microsoft C++
+- un file in uso
+- la libreria si installa con un altro nome
+- un problema di rete o un conflitto tra versioni
+- una dipendenza mancante
+
+![NuAnda UtyPython spiega perché una libreria non si aggiorna: pymupdf 2.3 ha bisogno di onnxruntime, che non esiste ancora per Python 3.15, con cosa fare e l'errore del registro](https://nuanda2.com/img/nuanda-utypython-libreria-it.webp)
+
+Tutto resta annotato in un registro.
+
+## Python sempre aggiornato
+
+NuAnda UtyPython ti mostra la versione di Python installata e quella nuova, la aggiorna con l'installer ufficiale di python.org e ti dà l'elenco delle librerie da reinstallare.
+
+Su Windows, inoltre, pulisce i resti delle versioni vecchie e può togliere le voci doppie di IDLE.
+
+## A chi serve NuAnda UtyPython
+
+Lo usano sviluppatori e tecnici che scrivono piccoli strumenti in Python e hanno bisogno che li apra anche chi non ha Python sul computer. L'interfaccia è in italiano, spagnolo, catalano e inglese e su Windows parte nella lingua del sistema.
+
+Se ti serve un programma completo per la tua azienda, possiamo svilupparlo con il nostro servizio di software su misura.
 
 
 
 ## Cosa fa
 
-- **Da .py a .exe.** Crea con un clic l'eseguibile Windows del tuo programma.
-- **Icona personalizzata.** Scegli o trascini un file .ico e l'applicazione ha la sua icona.
-- **Dipendenze.** Installa i pacchetti che usa il programma e salva il requirements.txt.
-- **Python aggiornato.** Aggiorna Python e i pacchetti che hai installato.
-- **Trascina e rilascia.** Trascina nella finestra il file .py o l'icona, oppure incolla il percorso.
+- **Apre il .py all'istante.** Trascini il file .py e in una frazione di secondo vedi le librerie installate, quelle mancanti e i file di dati che usa.
+- **Icona .ico o .png.** Il PNG diventa .ico con tutte le misure. L'icona va sull'exe, sulla cartella e nella finestra del programma.
+- **Programma pronto da consegnare.** Crea l'exe in una cartella con il nome del programma: in cartella o file unico, con o senza console.
+- **Installer proprio.** Crea l'installer di Windows con benvenuto, collegamenti e disinstallazione, in italiano, spagnolo, catalano o inglese.
+- **Librerie senza sorprese.** Installa, aggiorna o disinstalla le librerie e, se una non si installa, spiega il motivo e cosa fare.
+- **Python aggiornato.** Aggiorna Python con l'installer ufficiale di python.org e, su Windows, pulisce i resti delle versioni vecchie.
+- **Anche su Mac.** Su un Mac con chip Apple crea l'applicazione .app del tuo programma e il .dmg per consegnarla.
 
 ## Per chi è
 
@@ -60,36 +108,44 @@ Per sviluppatori e tecnici che realizzano strumenti in Python e devono consegnar
 
 ## Sistemi
 
-Windows
+Windows, Mac
 
 ## Installazione
 
 **Windows.** L'installatore non ha un certificato di firma del codice: se Windows SmartScreen lo ferma, premi «Ulteriori informazioni» › «Esegui comunque».
 
+**Mac.** L'installatore non ha un certificato Apple: se macOS lo blocca la prima volta, fai clic con il tasto destro sul file e scegli «Apri».
+
 Poi apri il programma e vai in **Impostazioni › Inserisci codice** per attivare il codice ricevuto per email.
 
 ## Domande frequenti
 
-**Il computer di destinazione ha bisogno di Python?**  
+**Il computer di destinazione deve avere Python?**  
 No, il file .exe funziona su Windows senza installare Python.
 
-**Posso mettere un'icona all'applicazione?**  
-Sì. Scegli o trascini un file .ico e l'applicazione lo usa come icona.
+**Posso dare un'icona all'applicazione?**  
+Sì. Scegli un file .ico o .png, e il PNG diventa .ico con tutte le misure.
 
-**Installa le dipendenze del programma?**  
-Le installa: i pacchetti che usa il programma, e in più salva il file requirements.txt.
+**Crea anche l'installer del programma?**  
+Sì: un installer di Windows con collegamenti e disinstallazione, con i testi in italiano, spagnolo, catalano o inglese.
 
-**A cosa serve il requirements.txt?**  
-È l'elenco dei pacchetti del programma e serve a reinstallarli quando serve.
+**Cosa succede se una libreria non si installa?**  
+NuAnda UtyPython spiega il motivo con parole semplici e cosa fare, per esempio installare il compilatore Microsoft C++ o usare un'altra versione di Python.
+
+**Che fine fa il mio file .py?**  
+Viene spostato nella cartella del programma, accanto all'exe, all'icona e ai dati.
 
 **Bisogna scrivere comandi?**  
-Nessuno. Trascini il file .py o l'icona nella finestra, oppure ne incolli il percorso, e crei l'eseguibile con un clic.
+No. Trascini il file .py nella finestra e crei il programma con un clic.
 
 **Su quali sistemi funziona?**  
-Su Windows.
+Su Windows e su Mac con chip Apple (M1 o successivo) e macOS 13 o successivo. Su Windows crea programmi .exe e il loro installer; su Mac, applicazioni .app e il loro .dmg. Sul Mac serve Python installato.
+
+**Cosa faccio se il Mac non apre l'installatore?**  
+L'installatore per Mac non ha un certificato Apple. La prima volta fai doppio clic sul file .pkg e chiudi l'avviso di macOS. Poi vai in Impostazioni di Sistema › Privacy e sicurezza, fai clic su «Apri comunque» e conferma con la password del Mac.
 
 **Si può adattare alle esigenze della mia azienda?**  
-Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura per le tue esigenze, con il servizio di software su misura.
+Sì. Se ce lo chiedi, adattiamo il programma o ne facciamo una versione su misura per le tue esigenze. Lo facciamo con il servizio di software su misura.
 
 ## Hai trovato un errore o vuoi una funzione?
 

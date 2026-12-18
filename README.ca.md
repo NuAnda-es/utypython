@@ -1,22 +1,39 @@
-# UtyPython
+# NuAnda UtyPython
 
-**Desenvolupament Python.** Has fet una eina en Python i la vols donar a algú que no té Python instal·lat. Per convertir Python a exe amb UtyPython tries el fitxer .py, hi afegeixes una icona .ico si vols i crees l'executable amb un clic. El programa instal·la les dependències necessàries, desa el fitxer requirements.txt i et deixa una aplicació .exe que funciona a Windows sense instal·lar Python. A més, manté al dia Python i els seus paquets.
+**Desenvolupament Python.** Has fet una eina en Python i la vols donar a algú que no té Python instal·lat. Amb NuAnda UtyPython arrossegues el fitxer .py, tries una icona .ico o .png i crees el programa: a Windows, una carpeta amb l'.exe, les seves dades i, si vols, el seu propi instal·lador; en un Mac amb xip Apple, l'aplicació .app i el seu .dmg. Abans et diu quines llibreries falten, les instal·la i, si alguna no s'instal·la, t'explica per què amb paraules senzilles.
 
 [Pàgina del programa i prova gratuïta de 3 dies](https://nuanda2.com/programari/utypython) · En castellà: [README.md](README.md) · En italià: [README.it.md](README.it.md)
 
-> En aquest repositori hi ha la documentació de UtyPython: què fa, preguntes freqüents i avisos d'errors. Aquí no es descarrega el programa.
+> En aquest repositori hi ha la documentació de NuAnda UtyPython: què fa, preguntes freqüents i avisos d'errors. Aquí no es descarrega el programa.
 
-![UtyPython](https://nuanda2.com/img/utypython.webp)
+![NuAnda UtyPython](https://nuanda2.com/img/nuanda-utypython-ca.webp)
 
 ## Com convertir Python a exe pas a pas
 
-1. **Tria el fitxer .py**: selecciona'l o arrossega'l a la finestra.
-2. **Afegeix la icona** si vols, un fitxer .ico per a l'aplicació.
-3. **Instal·la les dependències.** UtyPython instal·la el que el programa necessita.
-4. **Desa els requirements**, la llista de paquets per reinstal·lar-los quan calgui.
-5. **Crea l'EXE** i tindràs l'aplicació a punt per fer servir a Windows.
+1. **Arrossega el fitxer .py** a la finestra o tria'l. NuAnda UtyPython t'ensenya les llibreries instal·lades i les que falten.
+2. **Tria la icona**, un fitxer .ico o .png.
+3. **Escriu les dades del programa**: nom, versió, autor i copyright, que surten a les propietats de l'.exe.
+4. **Crea el programa**, en una carpeta o en un fitxer únic, amb consola o sense.
+5. **Prova'l i crea l'instal·lador.** NuAnda UtyPython obre el programa acabat de crear, et diu si arrenca o es tanca amb un error i en prepara l'instal·lador.
 
-Tot es fa des d'una finestra. Arrossegues el fitxer .py o la icona, o n'enganxes la ruta, i no cal escriure cap ordre.
+![NuAnda UtyPython amb un fitxer .py acabat d'arrossegar: llibreries instal·lades, que falten i que cal actualitzar, icona, dades del programa i la carpeta de dades trobada tota sola](https://nuanda2.com/img/nuanda-utypython-programa-ca.webp)
+
+Tot es fa des d'una finestra, sense escriure cap ordre. El fitxer .py es mou a la carpeta del programa, al costat de l'.exe, la icona, les dades i el fitxer BUILD_INFO.txt. En mode carpeta, les llibreries queden al costat de l'.exe, com en qualsevol programa de Windows, i el programa s'obre de seguida.
+
+## Tot el que fa NuAnda UtyPython, en una sola finestra
+
+El més habitual per convertir Python a exe és escriure ordres a la consola, endevinar quina llibreria falta, tornar-ho a provar i descobrir al final que el programa no arrenca en un altre ordinador. NuAnda UtyPython fa tota aquesta feina per tu i t'avisa de cada problema abans que el trobi qui rep el programa:
+
+- **Obre el .py en una o dues dècimes de segon** i troba tot sol els fitxers de dades que fa servir el programa.
+- **Et diu quines llibreries falten** i les instal·la una a una.
+- **Si una llibreria no s'instal·la, t'explica per què** amb paraules normals i què has de fer.
+- **Posa la teva icona** a l'.exe, a la carpeta i a la finestra del programa, també amb tkinter i CustomTkinter.
+- **Escriu el nom, la versió, l'autor i el copyright** a les propietats de l'.exe.
+- **Crea el programa i el prova**: et diu si arrenca o si es tanca amb un error.
+- **Crea l'instal·lador**, amb benvinguda, accessos directes i desinstal·lació, com el d'un programa comercial.
+- **Manté Python al dia** amb l'instal·lador oficial de python.org.
+
+Tot amb el ratolí: arrossegues el fitxer, tries la icona i prems un botó.
 
 ## Crear un executable de Python a Windows per a qui no té Python
 
@@ -24,23 +41,52 @@ En principi, un programa escrit en Python només funciona si l'ordinador on s'ex
 
 En convertir Python a exe, qui rep el programa només ha d'obrir l'aplicació. El fitxer .exe funciona a Windows sense instal·lar Python.
 
-## Un executable amb la seva pròpia icona
+## Un executable amb la seva pròpia icona i les seves dades
 
-Una eina que has de lliurar es reconeix abans si té la seva icona. A UtyPython tries o arrossegues un fitxer .ico i l'aplicació .exe apareix amb aquesta icona.
+Una eina que has de lliurar es reconeix abans si té la seva icona. Tries un fitxer .ico o un .png, i el PNG es converteix en .ico amb totes les mides. La icona surt a l'.exe, a la carpeta i a la finestra del programa, també a les aplicacions fetes amb tkinter o CustomTkinter.
 
-## Dependències i fitxer requirements.txt
+A les propietats de l'.exe surten el nom, la versió, l'autor i el copyright que escrius.
 
-El requirements.txt és la llista de paquets dels quals depèn un programa Python. Amb aquest fitxer qualsevol pot tornar a instal·lar just el que el programa necessita.
+## Un instal·lador per al teu programa
 
-UtyPython instal·la els paquets que fa servir el programa i desa el requirements.txt, perquè els puguis reinstal·lar quan calgui, en un altre ordinador o després d'una actualització.
+A Windows, a més de l'.exe, NuAnda UtyPython crea l'instal·lador del teu programa: pantalla de benvinguda amb la teva icona, imatges nítides a qualsevol escala de Windows, colors trets de la icona, accessos directes al menú Inici i a l'escriptori, i desinstal·lació. L'instal·lador porta a dins els fitxers de dades del programa. Els textos de l'instal·lador poden anar en català, castellà, italià o anglès, i la carpeta de l'instal·lador porta el nom segons l'idioma: Instal·lador, Instalador, Installatore o Installer.
 
-## Python i els seus paquets sempre al dia
+![NuAnda UtyPython després de crear el programa: l'.exe creat en 6 segons, 25,7 MB, i el seu instal·lador amb accessos directes i desinstal·lació](https://nuanda2.com/img/nuanda-utypython-creado.webp)
 
-A més de crear executables, UtyPython actualitza Python i els paquets instal·lats. No has d'anar buscant cada actualització per separat.
+A Mac prepara el fitxer .dmg, el format habitual per distribuir una aplicació .app.
 
-## Per a qui és UtyPython
+## Convertir Python en una app per a Mac
 
-El fan servir desenvolupadors i tècnics que escriuen petites eines en Python i necessiten que les obri gent sense Python a l'ordinador.
+En un Mac amb xip Apple (M1 o posterior) i macOS 13 o posterior, NuAnda UtyPython converteix el teu fitxer .py en una aplicació .app amb la seva icona i crea el .dmg per lliurar-la. Revisa les llibreries igual que a Windows i et diu si el programa acabat de crear arrenca.
+
+Per fer servir NuAnda UtyPython al Mac cal tenir Python instal·lat.
+
+## Llibreries: què falta i per què no s'instal·la
+
+Quan obres el .py veus les llibreries instal·lades i les que falten. Les versions noves es busquen després, en segon pla, perquè no hagis d'esperar.
+
+Pots cercar llibreries, actualitzar-les totes o només les que triïs, desinstal·lar-les i desar-ne la llista per instal·lar-la en un altre ordinador. S'instal·len una a una i, si alguna no s'instal·la, NuAnda UtyPython n'explica el motiu amb paraules senzilles i et diu què cal fer:
+
+- una versió de Python massa nova per a aquella llibreria
+- cal el compilador Microsoft C++
+- un fitxer en ús
+- la llibreria s'instal·la amb un altre nom
+- un problema de xarxa o un conflicte entre versions
+- una dependència que falta
+
+![NuAnda UtyPython explica per què una llibreria no s'actualitza: pymupdf 2.3 necessita onnxruntime, que encara no existeix per a Python 3.15, amb què cal fer i l'error del registre](https://nuanda2.com/img/nuanda-utypython-libreria-ca.webp)
+
+Tot queda anotat en un registre.
+
+## Python sempre al dia
+
+NuAnda UtyPython et mostra la versió de Python instal·lada i la nova, l'actualitza amb l'instal·lador oficial de python.org i et dona la llista de llibreries que cal reinstal·lar.
+
+A Windows, a més, neteja les restes de les versions antigues i pot treure les entrades duplicades d'IDLE.
+
+## Per a qui és NuAnda UtyPython
+
+El fan servir desenvolupadors i tècnics que escriuen petites eines en Python i necessiten que les obri gent sense Python a l'ordinador. La interfície és en català, castellà, italià i anglès i a Windows arrenca en l'idioma del sistema.
 
 Si el que necessites és un programa complet per a la teva empresa, el podem desenvolupar amb el nostre servei de programari a mida.
 
@@ -48,11 +94,13 @@ Si el que necessites és un programa complet per a la teva empresa, el podem des
 
 ## Què fa
 
-- **De .py a .exe.** Crea amb un clic l'executable de Windows del teu programa.
-- **Icona pròpia.** Tries o arrossegues un fitxer .ico i l'aplicació té la seva pròpia icona.
-- **Dependències.** Instal·la els paquets que fa servir el programa i desa el requirements.txt.
-- **Python al dia.** Actualitza Python i els paquets que tens instal·lats.
-- **Arrossegar i deixar anar.** Arrossega a la finestra el fitxer .py o la icona, o enganxa'n la ruta.
+- **Obre el .py a l'instant.** Arrossegues el fitxer .py i en una fracció de segon veus les llibreries instal·lades, les que falten i els fitxers de dades que fa servir.
+- **Icona .ico o .png.** El PNG es converteix en .ico amb totes les mides. La icona va a l'.exe, a la carpeta i a la finestra del programa.
+- **Programa a punt per lliurar.** Crea l'.exe en una carpeta amb el nom del programa: en carpeta o fitxer únic, amb consola o sense.
+- **Instal·lador propi.** Crea l'instal·lador de Windows amb benvinguda, accessos directes i desinstal·lació, en català, castellà, italià o anglès.
+- **Llibreries sense sorpreses.** Instal·la, actualitza o desinstal·la llibreries i, si una no s'instal·la, explica el motiu i què cal fer.
+- **Python al dia.** Actualitza Python amb l'instal·lador oficial de python.org i, a Windows, neteja les restes de les versions antigues.
+- **També a Mac.** En un Mac amb xip Apple crea l'aplicació .app del teu programa i el .dmg per lliurar-la.
 
 ## Per a qui és
 
@@ -60,11 +108,13 @@ Per a desenvolupadors i tècnics que fan eines en Python i les han de lliurar a 
 
 ## Sistemes
 
-Windows
+Windows, Mac
 
 ## Instal·lació
 
 **Windows.** L'instal·lador no porta certificat de signatura de codi: si Windows SmartScreen l'atura, prem «Més informació» › «Executa igualment».
+
+**Mac.** L'instal·lador no porta certificat d'Apple: si macOS el bloqueja la primera vegada, fes clic amb el botó dret al fitxer i tria «Obre».
 
 Després obre el programa i ves a **Configuració › Introdueix el codi** per activar el codi que reps per correu.
 
@@ -74,19 +124,25 @@ Després obre el programa i ves a **Configuració › Introdueix el codi** per a
 No, el fitxer .exe funciona a Windows sense instal·lar Python.
 
 **Puc posar una icona a l'aplicació?**  
-Sí. Tries o arrossegues un fitxer .ico i l'aplicació el fa servir com a icona.
+Sí. Tries un fitxer .ico o .png, i el PNG es converteix en .ico amb totes les mides.
 
-**Instal·la les dependències del programa?**  
-Les instal·la: els paquets que fa servir el programa, i a més desa el fitxer requirements.txt.
+**També crea l'instal·lador del programa?**  
+Sí: un instal·lador de Windows amb accessos directes i desinstal·lació, amb els textos en català, castellà, italià o anglès.
 
-**Per a què serveix el requirements.txt?**  
-És la llista de paquets del programa, i serveix per reinstal·lar-los quan calgui.
+**Què passa si una llibreria no s'instal·la?**  
+NuAnda UtyPython n'explica el motiu amb paraules senzilles i què cal fer, per exemple instal·lar el compilador Microsoft C++ o fer servir una altra versió de Python.
+
+**Què passa amb el meu fitxer .py?**  
+Es mou a la carpeta del programa, al costat de l'.exe, la icona i les dades.
 
 **Cal escriure ordres?**  
-Cap. Arrossegues el fitxer .py o la icona a la finestra, o n'enganxes la ruta, i crees l'executable amb un clic.
+Cap. Arrossegues el fitxer .py a la finestra i crees el programa amb un clic.
 
 **En quins sistemes funciona?**  
-A Windows.
+A Windows i a Mac amb xip Apple (M1 o posterior) i macOS 13 o posterior. A Windows crea programes .exe i el seu instal·lador; a Mac, aplicacions .app i el seu .dmg. Al Mac cal tenir Python instal·lat.
+
+**Què faig si el Mac no obre l'instal·lador?**  
+L'instal·lador per a Mac no porta certificat d'Apple. La primera vegada, fes doble clic al fitxer .pkg i tanca l'avís de macOS. Després ves a Configuració del Sistema › Privacitat i seguretat, fes clic a «Obre igualment» i confirma amb la contrasenya del Mac.
 
 **Es pot adaptar a les necessitats de la meva empresa?**  
 Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a les teves necessitats. Ho fem amb el servei de programari a mida.
