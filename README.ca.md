@@ -147,6 +147,24 @@ L'instal·lador per a Mac no porta certificat d'Apple. La primera vegada, fes do
 **Es pot adaptar a les necessitats de la meva empresa?**  
 Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a les teves necessitats. Ho fem amb el servei de programari a mida.
 
+## Novetats
+
+**Versió actual: 14.3.1** (22/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 14.3.1 · 22/12/2026
+
+- Fes clic al número de versió, a baix, per buscar actualitzacions: el programa sempre et respon.
+
+### 14.3.0 · 22/12/2026
+
+- El programa t'avisa quan hi ha una versió nova i, a Windows, s'actualitza sol.
+- Nou instal·lador en italià, castellà i català.
+
+### 14.2.3 · 20/12/2026
+
+- Pantalla de llicència com als altres programes: un sol camp per al codi, de prova o de llicència, i un sol botó «Compra la llicència».
+- La prova de 3 dies es bloqueja en caducar també amb el programa obert, i no s'allarga si s'endarrereix el rellotge de l'ordinador.
+
 ## Has trobat un error o vols una funció?
 
 Obre un avís a [Issues](../../issues) indicant la versió del programa, el sistema i què ha passat. No hi posis contrasenyes ni dades d'accés.

@@ -147,6 +147,24 @@ En Windows y en Mac con chip Apple (M1 o posterior) y macOS 13 o posterior. En W
 **¿Qué hago si el Mac no abre el instalador?**  
 El instalador para Mac no lleva certificado de Apple. La primera vez, haz doble clic en el archivo .pkg y cierra el aviso de macOS. Después ve a Ajustes del Sistema › Privacidad y seguridad, pulsa «Abrir igualmente» y confirma con la contraseña del Mac.
 
+## Novedades
+
+**Versión actual: 14.3.1** (22/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 14.3.1 · 22/12/2026
+
+- Haz clic en el número de versión, abajo, para buscar actualizaciones: el programa siempre te responde.
+
+### 14.3.0 · 22/12/2026
+
+- El programa te avisa cuando hay una versión nueva y, en Windows, se actualiza solo.
+- Nuevo instalador en italiano, español y catalán.
+
+### 14.2.3 · 20/12/2026
+
+- Pantalla de licencia como en los demás programas: un solo campo para el código, de prueba o de licencia, y un solo botón «Comprar la licencia».
+- La prueba de 3 días se bloquea al caducar también con el programa abierto, y no se alarga si se atrasa el reloj del ordenador.
+
 ## ¿Has encontrado un error o quieres una función?
 
 Abre un aviso en [Issues](../../issues) indicando versión del programa, sistema y qué ha pasado. No pongas contraseñas ni datos de acceso.

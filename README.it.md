@@ -147,6 +147,24 @@ L'installatore per Mac non ha un certificato Apple. La prima volta fai doppio cl
 **Si può adattare alle esigenze della mia azienda?**  
 Sì. Se ce lo chiedi, adattiamo il programma o ne facciamo una versione su misura per le tue esigenze. Lo facciamo con il servizio di software su misura.
 
+## Novità
+
+**Versione attuale: 14.3.1** (22/12/2026). Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 14.3.1 · 22/12/2026
+
+- Un clic sul numero della versione, in basso, cerca gli aggiornamenti: il programma ti risponde sempre.
+
+### 14.3.0 · 22/12/2026
+
+- Il programma ti avvisa quando c'è una versione nuova e, su Windows, si aggiorna da solo.
+- Nuovo installatore in italiano, spagnolo e catalano.
+
+### 14.2.3 · 20/12/2026
+
+- Schermata della licenza come negli altri programmi: un solo campo per il codice, di prova o di licenza, e un solo pulsante «Compra la licenza».
+- La prova di 3 giorni si blocca alla scadenza anche con il programma aperto, e non si allunga se si mette indietro l'orologio del computer.
+
 ## Hai trovato un errore o vuoi una funzione?
 
 Apri una segnalazione in [Issues](../../issues) indicando versione del programma, sistema e cosa è successo. Non inserire password né dati di accesso.
