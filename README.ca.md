@@ -78,6 +78,8 @@ Pots cercar llibreries, actualitzar-les totes o només les que triïs, desinstal
 
 Tot queda anotat en un registre.
 
+Ja t'ha sortit un error? Mira com resoldre «No module named» a PyInstaller.
+
 ## Python sempre al dia
 
 NuAnda UtyPython et mostra la versió de Python instal·lada i la nova, l'actualitza amb l'instal·lador oficial de python.org i et dona la llista de llibreries que cal reinstal·lar.
@@ -89,8 +91,6 @@ A Windows, a més, neteja les restes de les versions antigues i pot treure les e
 El fan servir desenvolupadors i tècnics que escriuen petites eines en Python i necessiten que les obri gent sense Python a l'ordinador. La interfície és en català, castellà, italià i anglès i a Windows arrenca en l'idioma del sistema.
 
 Si el que necessites és un programa complet per a la teva empresa, el podem desenvolupar amb el nostre servei de programari a mida.
-
-
 
 ## Què fa
 
@@ -108,13 +108,13 @@ Per a desenvolupadors i tècnics que fan eines en Python i les han de lliurar a 
 
 ## Sistemes
 
-Windows, Mac
+Windows, macOS
 
 ## Instal·lació
 
 **Windows.** L'instal·lador no porta certificat de signatura de codi: si Windows SmartScreen l'atura, prem «Més informació» › «Executa igualment».
 
-**Mac.** L'instal·lador no porta certificat d'Apple: si macOS el bloqueja la primera vegada, fes clic amb el botó dret al fitxer i tria «Obre».
+**Mac.** L'instal·lador no porta certificat d'Apple: si macOS el bloqueja la primera vegada, ves a Configuració del Sistema › Privacitat i seguretat i prem «Obre igualment».
 
 Després obre el programa i ves a **Configuració › Introdueix el codi** per activar el codi que reps per correu.
 
@@ -149,18 +149,18 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 
 ## Novetats
 
-**Versió actual: 14.3.1** (22/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 14.3.1.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
 
-### 14.3.1 · 22/12/2026
+### 14.3.1
 
 - Fes clic al número de versió, a baix, per buscar actualitzacions: el programa sempre et respon.
 
-### 14.3.0 · 22/12/2026
+### 14.3.0
 
 - El programa t'avisa quan hi ha una versió nova i, a Windows, s'actualitza sol.
 - Nou instal·lador en italià, castellà i català.
 
-### 14.2.3 · 20/12/2026
+### 14.2.3
 
 - Pantalla de llicència com als altres programes: un sol camp per al codi, de prova o de llicència, i un sol botó «Compra la llicència».
 - La prova de 3 dies es bloqueja en caducar també amb el programa obert, i no s'allarga si s'endarrereix el rellotge de l'ordinador.

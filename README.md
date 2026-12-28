@@ -81,6 +81,8 @@ Puedes buscar librerías, actualizarlas todas o solo las que elijas, desinstalar
 
 Todo queda anotado en un registro.
 
+¿Ya te ha salido un error? Mira cómo resolver «No module named» en PyInstaller.
+
 ## Python siempre al día
 
 NuAnda UtyPython te muestra la versión de Python instalada y la nueva, la actualiza con el instalador oficial de python.org y te da la lista de librerías que hay que reinstalar.
@@ -92,8 +94,6 @@ En Windows además limpia los restos de las versiones antiguas y puede quitar la
 Lo usan desarrolladores y técnicos que escriben pequeñas herramientas en Python y necesitan que las abra gente sin Python en su ordenador. La interfaz está en español, catalán, italiano e inglés y en Windows arranca en el idioma del sistema.
 
 Si lo que necesitas es un programa completo para tu empresa, podemos desarrollarlo con nuestro servicio de software a medida.
-
-
 
 ## Qué hace
 
@@ -111,13 +111,13 @@ Para desarrolladores y técnicos que hacen herramientas en Python y tienen que e
 
 ## Sistemas
 
-Windows, Mac
+Windows, macOS
 
 ## Instalación
 
 **Windows.** El instalador no lleva certificado de firma de código: si Windows SmartScreen lo detiene, pulsa «Más información» › «Ejecutar de todas formas».
 
-**Mac.** El instalador no lleva certificado de Apple: si macOS lo bloquea la primera vez, haz clic con el botón derecho en el archivo y elige «Abrir».
+**Mac.** El instalador no lleva certificado de Apple: si macOS lo bloquea la primera vez, ve a Ajustes del Sistema › Privacidad y seguridad y pulsa «Abrir igualmente».
 
 Después abre el programa y ve a **Ajustes › Introducir código** para activar el código que recibes por correo.
 
@@ -149,18 +149,18 @@ El instalador para Mac no lleva certificado de Apple. La primera vez, haz doble 
 
 ## Novedades
 
-**Versión actual: 14.3.1** (22/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 14.3.1.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
 
-### 14.3.1 · 22/12/2026
+### 14.3.1
 
 - Haz clic en el número de versión, abajo, para buscar actualizaciones: el programa siempre te responde.
 
-### 14.3.0 · 22/12/2026
+### 14.3.0
 
 - El programa te avisa cuando hay una versión nueva y, en Windows, se actualiza solo.
 - Nuevo instalador en italiano, español y catalán.
 
-### 14.2.3 · 20/12/2026
+### 14.2.3
 
 - Pantalla de licencia como en los demás programas: un solo campo para el código, de prueba o de licencia, y un solo botón «Comprar la licencia».
 - La prueba de 3 días se bloquea al caducar también con el programa abierto, y no se alarga si se atrasa el reloj del ordenador.

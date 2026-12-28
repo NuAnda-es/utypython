@@ -78,6 +78,8 @@ Puoi cercare librerie, aggiornarle tutte o solo quelle che scegli, disinstallarl
 
 Tutto resta annotato in un registro.
 
+Ti è già comparso un errore? Guarda come risolvere «No module named» in PyInstaller.
+
 ## Python sempre aggiornato
 
 NuAnda UtyPython ti mostra la versione di Python installata e quella nuova, la aggiorna con l'installer ufficiale di python.org e ti dà l'elenco delle librerie da reinstallare.
@@ -90,13 +92,11 @@ Lo usano sviluppatori e tecnici che scrivono piccoli strumenti in Python e hanno
 
 Se ti serve un programma completo per la tua azienda, possiamo svilupparlo con il nostro servizio di software su misura.
 
-
-
 ## Cosa fa
 
 - **Apre il .py all'istante.** Trascini il file .py e in una frazione di secondo vedi le librerie installate, quelle mancanti e i file di dati che usa.
 - **Icona .ico o .png.** Il PNG diventa .ico con tutte le misure. L'icona va sull'exe, sulla cartella e nella finestra del programma.
-- **Programma pronto da consegnare.** Crea l'exe in una cartella con il nome del programma: in cartella o file unico, con o senza console.
+- **Programma pronto da consegnare.** Crea il programma in modalità cartella o file unico, con o senza console.
 - **Installer proprio.** Crea l'installer di Windows con benvenuto, collegamenti e disinstallazione, in italiano, spagnolo, catalano o inglese.
 - **Librerie senza sorprese.** Installa, aggiorna o disinstalla le librerie e, se una non si installa, spiega il motivo e cosa fare.
 - **Python aggiornato.** Aggiorna Python con l'installer ufficiale di python.org e, su Windows, pulisce i resti delle versioni vecchie.
@@ -108,13 +108,13 @@ Per sviluppatori e tecnici che realizzano strumenti in Python e devono consegnar
 
 ## Sistemi
 
-Windows, Mac
+Windows, macOS
 
 ## Installazione
 
 **Windows.** L'installatore non ha un certificato di firma del codice: se Windows SmartScreen lo ferma, premi «Ulteriori informazioni» › «Esegui comunque».
 
-**Mac.** L'installatore non ha un certificato Apple: se macOS lo blocca la prima volta, fai clic con il tasto destro sul file e scegli «Apri».
+**Mac.** L'installatore non ha un certificato Apple: se macOS lo blocca la prima volta, vai in Impostazioni di Sistema › Privacy e sicurezza e premi «Apri comunque».
 
 Poi apri il programma e vai in **Impostazioni › Inserisci codice** per attivare il codice ricevuto per email.
 
@@ -149,18 +149,18 @@ Sì. Se ce lo chiedi, adattiamo il programma o ne facciamo una versione su misur
 
 ## Novità
 
-**Versione attuale: 14.3.1** (22/12/2026). Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 14.3.1.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
 
-### 14.3.1 · 22/12/2026
+### 14.3.1
 
 - Un clic sul numero della versione, in basso, cerca gli aggiornamenti: il programma ti risponde sempre.
 
-### 14.3.0 · 22/12/2026
+### 14.3.0
 
 - Il programma ti avvisa quando c'è una versione nuova e, su Windows, si aggiorna da solo.
 - Nuovo installatore in italiano, spagnolo e catalano.
 
-### 14.2.3 · 20/12/2026
+### 14.2.3
 
 - Schermata della licenza come negli altri programmi: un solo campo per il codice, di prova o di licenza, e un solo pulsante «Compra la licenza».
 - La prova di 3 giorni si blocca alla scadenza anche con il programma aperto, e non si allunga se si mette indietro l'orologio del computer.
