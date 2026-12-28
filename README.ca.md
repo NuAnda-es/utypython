@@ -114,7 +114,7 @@ Windows, macOS
 
 **Windows.** L'instal·lador no porta certificat de signatura de codi: si Windows SmartScreen l'atura, prem «Més informació» › «Executa igualment».
 
-**Mac.** L'instal·lador no porta certificat d'Apple: si macOS el bloqueja la primera vegada, ves a Configuració del Sistema › Privacitat i seguretat i prem «Obre igualment».
+**Mac.** L'instal·lador no porta certificat d'Apple: si macOS el bloqueja la primera vegada, ves a Configuració del Sistema › Privadesa i seguretat i prem «Obre igualment».
 
 Després obre el programa i ves a **Configuració › Introdueix el codi** per activar el codi que reps per correu.
 
