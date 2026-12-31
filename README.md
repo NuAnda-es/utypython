@@ -19,7 +19,7 @@
 ![NuAnda UtyPython con un archivo .py recién arrastrado: librerías instaladas, que faltan y que hay que actualizar, icono, datos del programa y la carpeta de datos encontrada sola](https://nuanda.es/img/nuanda-utypython-programa-es.webp)
 *Arrastras el .py y lo ves todo en una pantalla: librerías instaladas, que faltan o que hay que actualizar, icono, datos del programa y archivos de datos.*
 
-Todo se hace desde una ventana, sin escribir comandos. El archivo .py se mueve a la carpeta del programa, junto al .exe, el icono, los datos y el archivo BUILD_INFO.txt. En modo carpeta, las librerías quedan junto al .exe, como en cualquier programa de Windows, y el programa se abre enseguida.
+Todo se hace desde una ventana, sin escribir comandos. El archivo .py se mueve a la carpeta del programa, junto al .exe, el icono y los datos. En modo carpeta, las librerías quedan todas juntas en la carpeta «File»: a la vista solo está lo que te sirve, y el programa se abre enseguida.
 
 ## Todo lo que hace NuAnda UtyPython, en una sola ventana
 
@@ -51,6 +51,8 @@ En las propiedades del .exe aparecen el nombre, la versión, el autor y el copyr
 ## Un instalador para tu programa
 
 En Windows, además del .exe, NuAnda UtyPython crea el instalador de tu programa: pantalla de bienvenida con tu icono, imágenes nítidas en cualquier escala de Windows, colores sacados del icono, accesos directos en el menú Inicio y en el escritorio, y desinstalación. El instalador lleva dentro los archivos de datos del programa. Los textos del instalador pueden ir en español, catalán, italiano o inglés, y la carpeta del instalador se llama según el idioma: Instalador, Instal·lador, Installatore o Installer.
+
+Cuando un cliente actualiza en Windows un programa creado con UtyPython, los datos que ha modificado se conservan. Al desinstalarlo, puede elegir si los guarda.
 
 ![NuAnda UtyPython tras crear el programa: el .exe creado en 6 segundos, 25,7 MB, y su instalador con accesos directos y desinstalación](https://nuanda.es/img/nuanda-utypython-creado.webp)
 *Programa creado en 6 segundos, con su instalador al lado. Desde aquí abres la carpeta, el programa o el instalador.*
@@ -100,6 +102,8 @@ Si lo que necesitas es un programa completo para tu empresa, podemos desarrollar
 - **Abre el .py al momento.** Arrastras el archivo .py y en una fracción de segundo ves las librerías instaladas, las que faltan y los archivos de datos que usa.
 - **Icono .ico o .png.** El PNG se convierte en .ico con todas las medidas. El icono va en el .exe, en la carpeta y en la ventana del programa.
 - **Programa listo para entregar.** Crea el .exe en una carpeta con el nombre del programa: en carpeta o archivo único, con o sin consola.
+- **Carpeta ordenada.** A la vista quedan el .exe, el .py, el icono, los datos y el instalador. Las librerías van todas juntas en «File».
+- **Sin claves por error.** Los archivos que parecen contener claves o contraseñas no entran en el programa si no los eliges tú, y UtyPython te avisa.
 - **Instalador propio.** Crea el instalador de Windows con bienvenida, accesos directos y desinstalación, en español, catalán, italiano o inglés.
 - **Librerías sin sorpresas.** Instala, actualiza o desinstala librerías y, si una no se instala, explica el motivo y qué hacer.
 - **Python al día.** Actualiza Python con el instalador oficial de python.org y, en Windows, limpia los restos de las versiones antiguas.
@@ -138,6 +142,9 @@ NuAnda UtyPython explica el motivo con palabras sencillas y qué hacer, por ejem
 **¿Qué pasa con mi archivo .py?**  
 Se mueve a la carpeta del programa, junto al .exe, el icono y los datos.
 
+**¿Qué pasa si la creación del programa falla?**  
+La carpeta anterior queda como estaba. Y cuando se sustituye un archivo, el anterior se guarda en una copia.
+
 **¿Hay que escribir comandos?**  
 Ninguno. Arrastras el archivo .py a la ventana y creas el programa con un clic.
 
@@ -149,7 +156,16 @@ El instalador para Mac no lleva certificado de Apple. La primera vez, haz doble 
 
 ## Novedades
 
-**Versión actual: 14.3.1.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 14.4.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 14.4.0
+
+- Carpeta del programa más ordenada: las librerías van en «File» y a la vista queda solo lo que necesitas.
+- Los programas creados con versiones anteriores también se ordenan al volver a crearlos.
+- Si la creación falla, la carpeta anterior queda como estaba. Los archivos sustituidos se guardan en una copia.
+- Los módulos .py de tu programa se reconocen e incluyen solos.
+- Los archivos que parecen contener claves o contraseñas no entran en el programa si no los eliges tú.
+- En Windows, cuando un cliente actualiza tu programa, los datos que ha modificado se conservan.
 
 ### 14.3.1
 
@@ -159,11 +175,6 @@ El instalador para Mac no lleva certificado de Apple. La primera vez, haz doble 
 
 - El programa te avisa cuando hay una versión nueva y, en Windows, se actualiza solo.
 - Nuevo instalador en italiano, español y catalán.
-
-### 14.2.3
-
-- Pantalla de licencia como en los demás programas: un solo campo para el código, de prueba o de licencia, y un solo botón «Comprar la licencia».
-- La prueba de 3 días se bloquea al caducar también con el programa abierto, y no se alarga si se atrasa el reloj del ordenador.
 
 ## ¿Has encontrado un error o quieres una función?
 

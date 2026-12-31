@@ -18,7 +18,7 @@
 
 ![NuAnda UtyPython con un file .py appena trascinato: librerie installate, mancanti e da aggiornare, icona, dati del programma e la cartella di dati trovata da sola](https://nuanda2.com/img/nuanda-utypython-programa-it.webp)
 
-Tutto si fa da una finestra, senza scrivere comandi. Il file .py viene spostato nella cartella del programma, accanto all'exe, all'icona, ai dati e al file BUILD_INFO.txt. In modalità cartella, le librerie stanno accanto all'exe, come in qualsiasi programma Windows, e il programma si apre subito.
+Tutto si fa da una finestra, senza scrivere comandi. Il file .py viene spostato nella cartella del programma, accanto all'exe, all'icona e ai dati. In modalità cartella, le librerie stanno tutte insieme nella cartella «File»: in vista c'è solo quello che ti serve, e il programma si apre subito.
 
 ## Tutto quello che fa NuAnda UtyPython, in una sola finestra
 
@@ -50,6 +50,8 @@ Nelle proprietà dell'exe compaiono il nome, la versione, l'autore e il copyrigh
 ## Un installer per il tuo programma
 
 Su Windows, oltre all'exe, NuAnda UtyPython crea l'installer del tuo programma: pagina di benvenuto con la tua icona, immagini nitide a ogni scala di Windows, colori presi dall'icona, collegamenti nel menu Start e sul desktop, e disinstallazione. L'installer contiene anche i file di dati del programma. I testi dell'installer possono essere in italiano, spagnolo, catalano o inglese, e la cartella dell'installer prende il nome dalla lingua: Installatore, Instalador, Instal·lador o Installer.
+
+Quando un cliente aggiorna su Windows un programma creato con UtyPython, i dati che ha modificato restano. Alla disinstallazione può scegliere se conservarli.
 
 ![NuAnda UtyPython dopo aver creato il programma: l'exe creato in 6 secondi, 25,7 MB, e il suo installer con collegamenti e disinstallazione](https://nuanda2.com/img/nuanda-utypython-creado.webp)
 
@@ -97,6 +99,8 @@ Se ti serve un programma completo per la tua azienda, possiamo svilupparlo con i
 - **Apre il .py all'istante.** Trascini il file .py e in una frazione di secondo vedi le librerie installate, quelle mancanti e i file di dati che usa.
 - **Icona .ico o .png.** Il PNG diventa .ico con tutte le misure. L'icona va sull'exe, sulla cartella e nella finestra del programma.
 - **Programma pronto da consegnare.** Crea il programma in modalità cartella o file unico, con o senza console.
+- **Cartella ordinata.** In vista restano l'exe, il .py, l'icona, i dati e l'installer. Le librerie stanno tutte insieme in «File».
+- **Niente chiavi per sbaglio.** I file che sembrano contenere chiavi o password non entrano nel programma se non li scegli tu, e UtyPython te lo dice.
 - **Installer proprio.** Crea l'installer di Windows con benvenuto, collegamenti e disinstallazione, in italiano, spagnolo, catalano o inglese.
 - **Librerie senza sorprese.** Installa, aggiorna o disinstalla le librerie e, se una non si installa, spiega il motivo e cosa fare.
 - **Python aggiornato.** Aggiorna Python con l'installer ufficiale di python.org e, su Windows, pulisce i resti delle versioni vecchie.
@@ -135,6 +139,9 @@ NuAnda UtyPython spiega il motivo con parole semplici e cosa fare, per esempio i
 **Che fine fa il mio file .py?**  
 Viene spostato nella cartella del programma, accanto all'exe, all'icona e ai dati.
 
+**Cosa succede se la creazione del programma non riesce?**  
+La cartella di prima resta com'era. E quando un file viene sostituito, quello di prima si conserva in una copia.
+
 **Bisogna scrivere comandi?**  
 No. Trascini il file .py nella finestra e crei il programma con un clic.
 
@@ -149,7 +156,16 @@ Sì. Se ce lo chiedi, adattiamo il programma o ne facciamo una versione su misur
 
 ## Novità
 
-**Versione attuale: 14.3.1.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 14.4.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 14.4.0
+
+- Cartella del programma più ordinata: le librerie stanno in «File» e in vista resta solo quello che ti serve.
+- Anche i programmi creati con le versioni precedenti si riordinano quando li ricrei.
+- Se la creazione non riesce, la cartella di prima resta com'era. I file sostituiti vengono conservati in una copia.
+- I moduli .py del tuo programma vengono riconosciuti e inclusi da soli.
+- I file che sembrano contenere chiavi o password non entrano nel programma se non li scegli tu.
+- Su Windows, quando un cliente aggiorna il tuo programma, i dati che ha modificato restano.
 
 ### 14.3.1
 
@@ -159,11 +175,6 @@ Sì. Se ce lo chiedi, adattiamo il programma o ne facciamo una versione su misur
 
 - Il programma ti avvisa quando c'è una versione nuova e, su Windows, si aggiorna da solo.
 - Nuovo installatore in italiano, spagnolo e catalano.
-
-### 14.2.3
-
-- Schermata della licenza come negli altri programmi: un solo campo per il codice, di prova o di licenza, e un solo pulsante «Compra la licenza».
-- La prova di 3 giorni si blocca alla scadenza anche con il programma aperto, e non si allunga se si mette indietro l'orologio del computer.
 
 ## Hai trovato un errore o vuoi una funzione?
 

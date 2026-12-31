@@ -18,7 +18,7 @@
 
 ![NuAnda UtyPython amb un fitxer .py acabat d'arrossegar: llibreries instal·lades, que falten i que cal actualitzar, icona, dades del programa i la carpeta de dades trobada tota sola](https://nuanda2.com/img/nuanda-utypython-programa-ca.webp)
 
-Tot es fa des d'una finestra, sense escriure cap ordre. El fitxer .py es mou a la carpeta del programa, al costat de l'.exe, la icona, les dades i el fitxer BUILD_INFO.txt. En mode carpeta, les llibreries queden al costat de l'.exe, com en qualsevol programa de Windows, i el programa s'obre de seguida.
+Tot es fa des d'una finestra, sense escriure cap ordre. El fitxer .py es mou a la carpeta del programa, al costat de l'.exe, la icona i les dades. En mode carpeta, les llibreries queden totes juntes a la carpeta «File»: a la vista només hi ha el que et serveix, i el programa s'obre de seguida.
 
 ## Tot el que fa NuAnda UtyPython, en una sola finestra
 
@@ -50,6 +50,8 @@ A les propietats de l'.exe surten el nom, la versió, l'autor i el copyright que
 ## Un instal·lador per al teu programa
 
 A Windows, a més de l'.exe, NuAnda UtyPython crea l'instal·lador del teu programa: pantalla de benvinguda amb la teva icona, imatges nítides a qualsevol escala de Windows, colors trets de la icona, accessos directes al menú Inici i a l'escriptori, i desinstal·lació. L'instal·lador porta a dins els fitxers de dades del programa. Els textos de l'instal·lador poden anar en català, castellà, italià o anglès, i la carpeta de l'instal·lador porta el nom segons l'idioma: Instal·lador, Instalador, Installatore o Installer.
+
+Quan un client actualitza a Windows un programa creat amb UtyPython, les dades que ha modificat es conserven. En desinstal·lar-lo, pot triar si les desa.
 
 ![NuAnda UtyPython després de crear el programa: l'.exe creat en 6 segons, 25,7 MB, i el seu instal·lador amb accessos directes i desinstal·lació](https://nuanda2.com/img/nuanda-utypython-creado.webp)
 
@@ -97,6 +99,8 @@ Si el que necessites és un programa complet per a la teva empresa, el podem des
 - **Obre el .py a l'instant.** Arrossegues el fitxer .py i en una fracció de segon veus les llibreries instal·lades, les que falten i els fitxers de dades que fa servir.
 - **Icona .ico o .png.** El PNG es converteix en .ico amb totes les mides. La icona va a l'.exe, a la carpeta i a la finestra del programa.
 - **Programa a punt per lliurar.** Crea l'.exe en una carpeta amb el nom del programa: en carpeta o fitxer únic, amb consola o sense.
+- **Carpeta ordenada.** A la vista queden l'.exe, el .py, la icona, les dades i l'instal·lador. Les llibreries van totes juntes a «File».
+- **Sense claus per error.** Els fitxers que semblen contenir claus o contrasenyes no entren al programa si no els tries tu, i UtyPython t'avisa.
 - **Instal·lador propi.** Crea l'instal·lador de Windows amb benvinguda, accessos directes i desinstal·lació, en català, castellà, italià o anglès.
 - **Llibreries sense sorpreses.** Instal·la, actualitza o desinstal·la llibreries i, si una no s'instal·la, explica el motiu i què cal fer.
 - **Python al dia.** Actualitza Python amb l'instal·lador oficial de python.org i, a Windows, neteja les restes de les versions antigues.
@@ -135,6 +139,9 @@ NuAnda UtyPython n'explica el motiu amb paraules senzilles i què cal fer, per e
 **Què passa amb el meu fitxer .py?**  
 Es mou a la carpeta del programa, al costat de l'.exe, la icona i les dades.
 
+**Què passa si la creació del programa falla?**  
+La carpeta anterior queda com estava. I quan se substitueix un fitxer, l'anterior es desa en una còpia.
+
 **Cal escriure ordres?**  
 Cap. Arrossegues el fitxer .py a la finestra i crees el programa amb un clic.
 
@@ -149,7 +156,16 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 
 ## Novetats
 
-**Versió actual: 14.3.1.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 14.4.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 14.4.0
+
+- Carpeta del programa més ordenada: les llibreries van a «File» i a la vista queda només el que necessites.
+- Els programes creats amb versions anteriors també s'ordenen quan els tornes a crear.
+- Si la creació falla, la carpeta anterior queda com estava. Els fitxers substituïts es desen en una còpia.
+- Els mòduls .py del teu programa es reconeixen i s'inclouen sols.
+- Els fitxers que semblen contenir claus o contrasenyes no entren al programa si no els tries tu.
+- A Windows, quan un client actualitza el teu programa, les dades que ha modificat es conserven.
 
 ### 14.3.1
 
@@ -159,11 +175,6 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 
 - El programa t'avisa quan hi ha una versió nova i, a Windows, s'actualitza sol.
 - Nou instal·lador en italià, castellà i català.
-
-### 14.2.3
-
-- Pantalla de llicència com als altres programes: un sol camp per al codi, de prova o de llicència, i un sol botó «Compra la llicència».
-- La prova de 3 dies es bloqueja en caducar també amb el programa obert, i no s'allarga si s'endarrereix el rellotge de l'ordinador.
 
 ## Has trobat un error o vols una funció?
 

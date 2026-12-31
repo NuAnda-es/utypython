@@ -1,5 +1,14 @@
 # Novedades de NuAnda UtyPython
 
+## 14.4.0
+
+- Carpeta del programa más ordenada: las librerías van en «File» y a la vista queda solo lo que necesitas.
+- Los programas creados con versiones anteriores también se ordenan al volver a crearlos.
+- Si la creación falla, la carpeta anterior queda como estaba. Los archivos sustituidos se guardan en una copia.
+- Los módulos .py de tu programa se reconocen e incluyen solos.
+- Los archivos que parecen contener claves o contraseñas no entran en el programa si no los eliges tú.
+- En Windows, cuando un cliente actualiza tu programa, los datos que ha modificado se conservan.
+
 ## 14.3.1
 
 - Haz clic en el número de versión, abajo, para buscar actualizaciones: el programa siempre te responde.
