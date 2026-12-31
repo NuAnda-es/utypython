@@ -156,7 +156,11 @@ Sì. Se ce lo chiedi, adattiamo il programma o ne facciamo una versione su misur
 
 ## Novità
 
-**Versione attuale: 14.4.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 14.4.1.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 14.4.1
+
+- Barra in basso più pulita: per cercare aggiornamenti basta un clic sul nome e sulla versione del programma.
 
 ### 14.4.0
 
@@ -170,11 +174,6 @@ Sì. Se ce lo chiedi, adattiamo il programma o ne facciamo una versione su misur
 ### 14.3.1
 
 - Un clic sul numero della versione, in basso, cerca gli aggiornamenti: il programma ti risponde sempre.
-
-### 14.3.0
-
-- Il programma ti avvisa quando c'è una versione nuova e, su Windows, si aggiorna da solo.
-- Nuovo installatore in italiano, spagnolo e catalano.
 
 ## Hai trovato un errore o vuoi una funzione?
 

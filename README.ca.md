@@ -156,7 +156,11 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 
 ## Novetats
 
-**Versió actual: 14.4.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 14.4.1.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 14.4.1
+
+- Barra inferior més neta: per cercar actualitzacions n'hi ha prou amb un clic al nom i la versió del programa.
 
 ### 14.4.0
 
@@ -170,11 +174,6 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 ### 14.3.1
 
 - Fes clic al número de versió, a baix, per buscar actualitzacions: el programa sempre et respon.
-
-### 14.3.0
-
-- El programa t'avisa quan hi ha una versió nova i, a Windows, s'actualitza sol.
-- Nou instal·lador en italià, castellà i català.
 
 ## Has trobat un error o vols una funció?
 

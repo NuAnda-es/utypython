@@ -1,5 +1,9 @@
 # Novedades de NuAnda UtyPython
 
+## 14.4.1
+
+- Barra inferior más limpia: para buscar actualizaciones basta un clic en el nombre y la versión del programa.
+
 ## 14.4.0
 
 - Carpeta del programa más ordenada: las librerías van en «File» y a la vista queda solo lo que necesitas.

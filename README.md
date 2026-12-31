@@ -156,7 +156,11 @@ El instalador para Mac no lleva certificado de Apple. La primera vez, haz doble 
 
 ## Novedades
 
-**Versión actual: 14.4.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 14.4.1.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 14.4.1
+
+- Barra inferior más limpia: para buscar actualizaciones basta un clic en el nombre y la versión del programa.
 
 ### 14.4.0
 
@@ -170,11 +174,6 @@ El instalador para Mac no lleva certificado de Apple. La primera vez, haz doble 
 ### 14.3.1
 
 - Haz clic en el número de versión, abajo, para buscar actualizaciones: el programa siempre te responde.
-
-### 14.3.0
-
-- El programa te avisa cuando hay una versión nueva y, en Windows, se actualiza solo.
-- Nuevo instalador en italiano, español y catalán.
 
 ## ¿Has encontrado un error o quieres una función?
 
